@@ -1,3 +1,4 @@
+![RMK Technologies Banner](file_000000001f8491f49250f6e97bd898eb.png)
 Hello, I'm Rosemary Makina 👋
 
 Founder of RMK Technologies | Aspiring Technology Entrepreneur
